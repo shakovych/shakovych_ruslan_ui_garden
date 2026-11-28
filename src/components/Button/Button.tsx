@@ -9,20 +9,12 @@ const StyledButton = styled.button<Omit<ButtonProps, "label">>`
   padding: 10px 20px;
   border: none;
   border-radius: 6px;
-  cursor: ${(props) =>
-    props.disabled ? "not-allowed" : "pointer"};
+  cursor: ${(props) => (props.disabled ? "not-allowed" : "pointer")};
 `;
 
-export const Button = ({
-  label,
-  backgroundColor,
-  disabled
-}: ButtonProps) => {
+export const Button = ({ label, backgroundColor, disabled }: ButtonProps) => {
   return (
-    <StyledButton
-      backgroundColor={backgroundColor}
-      disabled={disabled}
-    >
+    <StyledButton backgroundColor={backgroundColor} disabled={disabled}>
       {label}
     </StyledButton>
   );

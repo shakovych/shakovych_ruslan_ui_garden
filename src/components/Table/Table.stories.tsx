@@ -2,15 +2,15 @@ import { Table } from "./Table";
 
 export default {
   title: "Components/Table",
-  component: Table
+  component: Table,
 };
 
 export const Default = {
-  args: {}
+  args: {},
 };
 
 export const Disabled = {
   args: {
-    disabled: true
-  }
+    disabled: true,
+  },
 };
